@@ -1,7 +1,7 @@
 # 👨🏽‍💻 Alexandre Ferreira
 **Desenvolvedor**
 
-<p data-importer="text" align="left">Olá! 👋 Seja bem-vindo ao meu GitHub<br>Sou estudante de Análise e Desenvolvimento de Sistemas e tenho interesse em tecnologia, desenvolvimento de software e infraestrutura de TI.<br>Atualmente estou aprimorando meus conhecimentos em programação, desenvolvimento web, bancos de dados e ferramentas utilizadas no mercado de tecnologia.<br><br>🎯 Objetivos<br>- Evoluir como profissional de TI.<br>- Desenvolver projetos práticos.<br>- Aprimorar conhecimentos em desenvolvimento e suporte técnico.<br><br>💻 Tecnologias e ferramentas<br>Python<br>PHP<br>HTML5<br>CSS3<br>PostgreSQL<br>Docker<br>GitHub<br><br>📚 Atualmente estudando<br>- PHP e Laravel.<br>- Banco de dados.<br>- Docker e APIs REST.<br>- Boas práticas de desenvolvimento.<br><br>📫 Contato<br>LinkedIn: www.linkedin.com/in/alexandre-fs<br>E-mail: alee.fs09@gmail.com</p>
+<p data-importer="text" align="left">Olá! 👋 Seja bem-vindo ao meu GitHub<br>Sou estudante de Análise e Desenvolvimento de Sistemas e tenho interesse em tecnologia, desenvolvimento de software e infraestrutura de TI.<br>Atualmente estou aprimorando meus conhecimentos em programação, desenvolvimento web, bancos de dados e ferramentas utilizadas no mercado de tecnologia.<br><br>💻 Tecnologias e ferramentas<br>Python<br>PHP<br>HTML5<br>CSS3<br>PostgreSQL<br>Docker<br>GitHub<br><br>📚 Atualmente estudando<br>- PHP e Laravel.<br>- Banco de dados.<br>- Docker e APIs REST.<br>- Boas práticas de desenvolvimento.<br><br>📫 Contato<br>LinkedIn: www.linkedin.com/in/alexandre-fs<br>E-mail: alee.fs09@gmail.com</p>
 
 ###
 
